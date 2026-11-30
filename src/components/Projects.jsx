@@ -121,6 +121,7 @@ function ProjectItem({ project, index }) {
     technologies,
     live,
     github,
+    backend,
     color,
   } = project;
 
@@ -138,8 +139,9 @@ function ProjectItem({ project, index }) {
     >
       {/* Timeline Node */}
       <div
-        className={`absolute left-0 top-0 flex h-14 w-14 items-center justify-center rounded-2xl transition-all duration-500 ease-out ${seen ? "scale-100 opacity-100" : "scale-50 opacity-0"
-          }`}
+        className={`absolute left-0 top-0 flex h-14 w-14 items-center justify-center rounded-2xl transition-all duration-500 ease-out ${
+          seen ? "scale-100 opacity-100" : "scale-50 opacity-0"
+        }`}
         style={{
           background: color,
           boxShadow: `0 0 28px ${color}66`,
@@ -153,8 +155,9 @@ function ProjectItem({ project, index }) {
 
       {/* Project Card */}
       <article
-        className={`rounded-2xl border border-zinc-800/80 bg-zinc-950/90 p-6 transition-all duration-700 ease-out hover:border-red-900/70 hover:shadow-[0_0_40px_rgba(239,68,68,0.14)] sm:p-8 ${seen ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
-          }`}
+        className={`rounded-2xl border border-zinc-800/80 bg-zinc-950/90 p-6 transition-all duration-700 ease-out hover:border-red-900/70 hover:shadow-[0_0_40px_rgba(239,68,68,0.14)] sm:p-8 ${
+          seen ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0"
+        }`}
         style={{ transitionDelay: seen ? "0ms" : `${index * 90}ms` }}
       >
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
@@ -229,11 +232,20 @@ function ProjectItem({ project, index }) {
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 text-sm font-semibold text-red-500 transition-colors hover:text-red-400 sm:text-base"
             >
-              GitHub
+              {backend ? "Client Code" : "GitHub"}
+              <IconGitHub />
+            </a>
+          )}
 
-              <span className="group inline-flex items-center gap-2 text-sm font-semibold text-red-500 transition-colors hover:text-red-400 sm:text-base">
-                <IconGitHub />
-              </span>
+          {backend && (
+            <a
+              href={backend}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-2 text-sm font-semibold text-red-500 transition-colors hover:text-red-400 sm:text-base"
+            >
+              Server Code
+              <IconGitHub />
             </a>
           )}
 
@@ -274,13 +286,13 @@ export default function Projects() {
       const progress = reduce
         ? 1
         : Math.min(
-          1,
-          Math.max(
-            0,
-            (window.innerHeight * 0.65 - rect.top) /
-            Math.max(rect.height, 1)
-          )
-        );
+            1,
+            Math.max(
+              0,
+              (window.innerHeight * 0.65 - rect.top) /
+                Math.max(rect.height, 1)
+            )
+          );
 
       fill.style.transform = `scaleY(${progress})`;
     };
