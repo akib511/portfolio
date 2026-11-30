@@ -39,7 +39,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 border-t border-zinc-900 bg-black overflow-hidden"
+      className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 border-t border-zinc-900 bg-black overflow-hidden"
     >
       {/* 1. Background Grid Pattern */}
       <div

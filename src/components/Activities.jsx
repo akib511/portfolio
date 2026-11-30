@@ -62,7 +62,7 @@ export default function Activities() {
     return (
         <section
             id="activities"
-            className="relative overflow-hidden bg-black px-5 py-20 text-white sm:px-8 lg:px-16"
+            className="relative overflow-hidden bg-black px-5 py-12 text-white sm:px-8 sm:py-16 lg:px-16 lg:py-20"
         >
             <div className="mx-auto max-w-7xl">
                 <div className="mb-14 text-center">

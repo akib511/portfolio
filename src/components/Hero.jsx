@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative isolate overflow-hidden bg-black px-4 py-16 text-white sm:px-6 sm:py-20 lg:min-h-screen lg:px-8 lg:py-24"
+      className="relative isolate overflow-hidden bg-black px-4 py-12 text-white sm:px-6 sm:py-16 lg:min-h-screen lg:px-8 lg:py-20"
     >
       {/* Background Grid */}
       <div

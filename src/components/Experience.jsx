@@ -111,7 +111,7 @@ export default function MyJourney() {
     <section
       ref={sectionRef}
       id="my-journey"
-      className="relative overflow-hidden bg-[#050505] py-20 text-white sm:py-24 lg:py-32"
+      className="relative overflow-hidden bg-[#050505] py-12 text-white sm:py-16 lg:py-20"
     >
       {/* Background glow */}
       <div className="pointer-events-none absolute -left-40 top-40 h-80 w-80 rounded-full bg-red-600/[0.07] blur-[130px]" />
@@ -130,13 +130,13 @@ export default function MyJourney() {
           <div className="flex items-center justify-center gap-4">
             <span className="h-px w-8 bg-red-500" />
             <span className="text-xs font-bold uppercase tracking-[0.3em] text-red-500">
-              My Journey
+              My Challenge
             </span>
             <span className="h-px w-8 bg-red-500" />
           </div>
 
           <h2 className="mt-5 text-4xl font-black tracking-tight sm:text-5xl lg:text-6xl">
-            My <span className="text-red-500">Journey</span>
+            My <span className="text-red-500">Challenge</span>
           </h2>
 
           <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-zinc-400 sm:text-base">

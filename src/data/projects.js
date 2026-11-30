@@ -79,23 +79,7 @@ const projects = [
     github: "https://github.com/akib511/assignment-6-with-nextjs",
     color: "#f97316",
   },
-  {
-    number: "05",
-    slug: "dev-stack",
-    title: "Dev-Stack",
-    image: "/assets/dev-stack.png",
-    category: "Developer Resources",
-    description:
-      "A developer-focused project built to organize and present useful resources in a clean interface.",
-    technologies: [
-      "JavaScript",
-      "React",
-      "Web Development",
-    ],
-    live: "https://luxury-croquembouche-b1c70b.netlify.app/",
-    github: "https://github.com/akib511/Dev-Stack",
-    color: "#8b5cf6",
-  },
+
 ];
 
 export default projects;

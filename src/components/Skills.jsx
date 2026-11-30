@@ -418,7 +418,7 @@ export default function Skills() {
     <>
       <section
         id="skills"
-        className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-24 border-t border-zinc-900 bg-black overflow-hidden"
+        className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 border-t border-zinc-900 bg-black overflow-hidden"
       >
         {/* Background grid */}
         <div

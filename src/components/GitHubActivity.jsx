@@ -116,7 +116,7 @@ export default function GitHubActivity() {
 
     return (<section
         id="coding-activity"
-        className="relative overflow-hidden bg-[#090909] px-5 py-20 text-white sm:px-8 lg:px-16"
+        className="relative overflow-hidden bg-[#090909] px-5 py-12 text-white sm:px-8 sm:py-16 lg:px-16 lg:py-20"
     > <div className="mx-auto max-w-7xl"> <div className="mb-8 text-center"> <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-red-500">
         Open Source Journey </p>
 

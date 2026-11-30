@@ -14,41 +14,29 @@ import Activities from "@/components/Activities";
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-zinc-100 flex flex-col font-sans selection:bg-red-600/30 selection:text-white">
-      {/* 0. Opening Intro (once per session) */}
       <Intro />
 
-      {/* 1. Shared Navigation Bar */}
       <Navbar />
 
-      {/* Main Page Content */}
       <main className="flex-1">
-        {/* 2. Hero Section */}
         <Hero />
 
-        {/* 3. About Section */}
         <About />
 
-        {/* 4. Skills Section */}
         <Skills />
 
-        {/* 5. Experience Section */}
-        <Experience />
-
-        {/* 6. Projects Section */}
         <Projects />
 
-        {/* 7. Extra Activities Section */}
+        <Experience />
+
         <Activities />
 
-        {/* 8. Coding Activity Section */}
         <GitHubActivity />
 
-        {/* 9. Contact Section */}
         <Contact />
       </main>
 
-
       <Footer />
-    </div >
+    </div>
   );
 }
